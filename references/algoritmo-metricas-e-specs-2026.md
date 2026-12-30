@@ -93,7 +93,7 @@ Priorize **`3:4`** ou **`4:5`** no Feed/carrosséis (~1/3 a mais de tela mobile 
 
 - **Leitura 3-4s:** 1 ideia central por slide; se passar, corte metade do texto antes de reduzir a fonte.
 - **Densidade:** **10-20 palavras/slide** em impacto/transição e **20-35 palavras** em cards educativos de `Saves` (máx. 3-4 linhas).
-- **Fontes (base 1080 px):** corpo **30-36 px** (piso rígido **28 px**), subtítulos **48-64 px**, capa **72-112 px** (alinhado a `design-grafico-e-direcao-de-arte`). Margens `4:5`: topo `80 px`, base `120 px`, laterais `>= 60 px` (`94 px` para preservar `60 px` visuais após recorte de `34 px` do grid `3:4`).
+- **Fontes (base 1080 px):** corpo **30-36 px** (piso rígido **28 px**), subtítulos **48-64 px**, capa **72-112 px** (alinhado a `design-grafico`). Margens `4:5`: topo `80 px`, base `120 px`, laterais `>= 60 px` (`94 px` para preservar `60 px` visuais após recorte de `34 px` do grid `3:4`).
 - **Contraste e fotos:** mínimo **4.5:1 (WCAG AA)**; overlay escuro **40%-60%** sob texto em fotos.
 - **Economia visual:** até 2 famílias/pesos de fonte, 1 cor accent e 1 tratamento de imagem.
 

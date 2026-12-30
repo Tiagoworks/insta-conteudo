@@ -6,7 +6,7 @@ Stories atuam em **Alcance Conectado** (retenção, proximidade e conversão de 
 
 ## 1. Mix 40-30-20-10, Volume e Acessibilidade no Mudo
 
-Equilibre a semana em **40-30-20-10** (ou 80% relacionamento/valor e 20% venda), ancorando ofertas em dor real, bastidores e prova social:
+Equilibre a semana em **40-30-20-10** (90% valor, personalidade e engajamento; 10% promoção), ancorando ofertas em dor real, bastidores e prova social:
 - **40% Valor:** dicas rápidas, bastidores educativos, leituras de mercado, mini-tutoriais.
 - **30% Personalidade:** cotidiano com propósito, rotina real, humor, opiniões e erros aprendidos.
 - **20% Engajamento:** enquetes, quizzes, sliders, caixinhas e debates.
@@ -31,7 +31,7 @@ Estruture **começo, meio e fim** claros (benchmarks completos em `references/al
 - **Antes (Frame 1 morto):** "Bom dia, gente! Como vocês estão hoje?" + selfie estática.
   **Depois (gancho 1s):** "Acabei de perder 15 min num erro bobo de anúncio." *(<= 8 palavras, abre curiosidade).*
 - **Antes (sem legenda):** vídeo falado de 30s sem texto na tela.
-  **Depois (mudo-friendly):** vertical 9:16 com legenda nativa + frase-resumo na safe zone.
+  **Depois (pronto para o mudo):** vertical 9:16 com legenda nativa + frase-resumo na safe zone.
 - **Antes (despejo de Feed):** "Compartilhar no Story" sem contexto.
   **Depois (ponte real):** "Fiz este carrossel porque 3 clientes erraram o Slide 2 ontem. O ajuste mais rápido está no Slide 4."
 - **Antes (caixinha fria):** "Me pergunte qualquer coisa!" no Frame 1.
@@ -39,7 +39,7 @@ Estruture **começo, meio e fim** claros (benchmarks completos em `references/al
 
 ## 3. Escada de Fricção de Stickers, Follow-Through e Link Sticker
 
-Stickers interativos atingem **12%-18% de interação** (acima do Link Sticker). Aqueça em esforço crescente (taxas JMIR em `references/algoritmo-metricas-e-specs-2026.md`):
+No uso diário, stickers interativos superam o Link Sticker (média geral citada em benchmarks: **12%-18% de interação**). Aqueça em esforço crescente seguindo a participação relativa por tipo de sticker no recorte JMIR (`references/algoritmo-metricas-e-specs-2026.md`):
 1. **Degrau 1 (Frames 1-2) - Enquete (56,8%):** 1 toque; aquece o algoritmo na abertura.
 2. **Degrau 2 (Meio) - Quiz (56,6%):** gamifica e qualifica a audiência.
 3. **Degrau 3 (Pré-revelação) - Slider (51,2%):** mede temperatura e gera antecipação.
@@ -51,15 +51,15 @@ Stickers interativos atingem **12%-18% de interação** (acima do Link Sticker).
 ## 4. As 5 Sequências Narrativas
 
 ### 1. 4-Part Conversion Sequence (4-6 frames, uso diário)
-- **Frame 1 (Opener, 1s):** alto contraste, `<= 8` palavras, pergunta ou tese contraintuitiva.
+- **Frame 1 (Abertura, 1s):** alto contraste, `<= 8` palavras, pergunta ou tese contraintuitiva.
 - **Frame 2 (Valor, <10s):** 2-3 bullets escaneáveis + "o que isso muda para você".
 - **Frame 3 (Engajamento):** sticker conectado ao Frame 2 (enquete ou caixinha).
-- **Frame 4 (Soft CTA):** 1 ação única, preferencialmente palavra-chave no DM ("Me manda GUIA no Direct").
+- **Frame 4 (CTA leve):** 1 ação única, preferencialmente palavra-chave no DM ("Me manda GUIA no Direct").
 
 ### 2. Soap Opera Sequence (SOS, 5 blocos ou 5 dias)
 Modelo Andre Chaperon / Russell Brunson para lançamentos e séries:
 1. **Cenário + Gancho:** contextualiza e abre loop de tensão sem desfecho.
-2. **Alto Drama + Backstory + Muro:** ponto crítico, contexto e momento em que bateu na parede.
+2. **Alto Drama + História de origem + Muro:** ponto crítico, contexto e momento em que bateu na parede.
 3. **Epifania + Mecanismo:** descoberta que resolveu + oferta natural.
 4. **Benefícios Ocultos + Prova:** ganhos secundários + prints reais.
 5. **Urgência Real + CTA:** prazo/condição real + chamada direta.

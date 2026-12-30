@@ -1,17 +1,15 @@
-# conteudo-instagram-carrosseis-stories
+# insta-conteudo
 
-Skill Agent multi-arquivo em PT-BR para planejar, estruturar, escrever e auditar **carrosséis de alta retenção, sequências narrativas de Stories, posts estáticos, infográficos, memes, legendas SEO e funil editorial** no Instagram (padrões 2025-2026). Otimizada para economia de janela de contexto (carregamento progressivo).
+Agent Skill multi-arquivo em PT-BR para planejar, estruturar, escrever e auditar **carrosséis de alta retenção, sequências narrativas de Stories, posts estáticos, infográficos, memes, legendas SEO e funil editorial** no Instagram (padrões 2025-2026).
 
-**Tipo:** Skill Agent (opera em etapas obrigatórias com gates de validação e carregamento progressivo de referências para economizar janela de contexto).
-
-**Idioma:** Português do Brasil (PT-BR).
+**Compactação e otimização de contexto:** esta skill usa carregamento progressivo sob demanda, mantendo o `SKILL.md` enxuto e abrindo referências apenas quando necessário, sem encher a janela de contexto.
 
 ## Estrutura da Skill
 
 **4 referências principais**, **4 sub-referências** (`references/sub/`), **3 templates** e **1 linter Python** (total: 16 arquivos, incluindo SKILL.md, README.md, LICENSE e .gitignore):
 
 ```text
-conteudo-instagram-carrosseis-stories/
+insta-conteudo/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
@@ -48,13 +46,14 @@ python3 scripts/ig_lint.py meu-post.txt --json
 python3 scripts/ig_lint.py meu-post.json --strict
 ```
 
-Verifica janela dos **125 chars** (`... mais`), teto de **5 hashtags** (legenda + comentários), orçamento de palavras (`10-20 palavras` em impacto; `20-35 palavras` em cards educativos de `Saves`; capa `<= 8`), **AI slop PT-BR** (incluindo antítese clichê de IA e abstrações vazias de coach), **Unicode invisível** e placeholders `{{seu dado}}`.
+Verifica janela dos **125 chars** (`... mais`), teto de **5 hashtags** (legenda + comentários), orçamento de palavras (`10-20 palavras` em impacto; `20-35 palavras` em cards educativos de `Saves`; capa `<= 8`), **clichês de IA em PT-BR** (incluindo antítese clichê de IA e abstrações vazias de coach), **Unicode invisível** e placeholders `{{seu dado}}`.
 
 ## Fronteiras com Skills Irmãs (Suíte Tiagoworks)
 
-- **`design-grafico-e-direcao-de-arte`:** identidade visual, paleta, tipografia, composição gráfica e direção de arte.
-- **`roteiros-de-video-curto`:** roteiros falados de Reels, TikTok e YouTube Shorts.
-- **`copy-de-vendas-e-conversao`:** copy comercial avulsa, páginas de venda, anúncios e propostas fora do Instagram.
+- **`design-grafico`:** identidade visual, paleta, tipografia, composição gráfica e direção de arte.
+- **`roteiro-curto`:** roteiros falados de Reels, TikTok e YouTube Shorts.
+- **`copy-conversao`:** copy comercial avulsa, páginas de venda, anúncios e propostas fora do Instagram.
+- **`escrita-humana`:** humanização ou revisão editorial avulsa sem foco em retenção de Instagram.
 
 ## Licença e Créditos
 

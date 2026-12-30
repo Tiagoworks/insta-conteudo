@@ -47,7 +47,7 @@ No Feed mobile, apenas os primeiros **125 caracteres** (~2 linhas) aparecem ante
 ### Reenquadramento em Legendas e SEO (Antes / Depois)
 
 - **Antes (acima do teto/genérico):** colar sempre 12 tags como `#sucesso #foco #marketing #instagram` no 1º comentário.
-  **Depois (5 tags sob medida):** `#carrosselig #marketingdeconteudo #criadoresbr #bodoco #tiagoworks` *(adapte ao tema real).*
+  **Depois (5 tags sob medida):** `#carrosselig #marketingdeconteudo #criadoresbr #suacidade #tiagoworks` *(adapte ao tema real).*
 - **Antes (Alt Text vazio/tags):** vazio ou `#dica #insta`.
   **Depois (descritivo):** "Carrossel com 7 itens sobre como estruturar o Slide 2 para aumentar leitura no Instagram."
 - **Antes (cópia dos slides):** repetir os 8 slides em 180 palavras.
